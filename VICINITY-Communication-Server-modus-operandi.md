@@ -18,11 +18,13 @@ In order to understand how the groups are being managed to achieve this, there a
 * single user can be a member of multiple groups,
 * individual groups can have 'Contact list sharing' property enabled, which means, that any user added to such group will automatically see all the users in the group,
 * contacts in individual object's roster can be added either by direct request (Object A wants to add Object B into its roster - this is disabled for VICINITY Platform) or by adding them into the same group, that has 'Contact list sharing' property enabled,
-•	a group with 'Contact list sharing' property enabled can share this contact list with another group.
-Based on these rules defined by SHAR-Q Collaboration Web, we can define three types of groups that are being created for every registered organisation (Figure 2):
-•	myOrgId_ownDevices - each organisation has a group with all its devices ('myOrgId' is replaced by the real organisation ID and is always unique),
-•	myOrgId_agents - each organisation has a group with all its agents,
-•	contract - when a contract between a service and other devices/services is created in the neighbourhood manager, a new group is added to the communication server. This group will contain the same devices/services that the contract, allowing all of them to see each other.
+* a group with 'Contact list sharing' property enabled can share this contact list with another group.
+
+Based on these rules defined by the neighbourhood manager, we can define three types of groups that are being created for every registered organisation:
+* myOrgId_ownDevices - each organisation has a group with all its devices ('myOrgId' is replaced by the real organisation ID and is always unique),
+* myOrgId_agents - each organisation has a group with all its agents,
+* contract - when a contract between a service and other devices/services is created in the neighbourhood manager, a new group is added to the communication server. This group will contain the same devices/services that the contract, allowing all of them to see each other.
+
 All groups have shared roster. This means that all users within a group can see each other by default. All users are added to the communication server with a username and passwords as credentials. Processes that are executed when organisations want to share their objects among each other can now be defined:
 1. When an organisation is registered via the neighbourhood manager, a group with shared roster is created in the communication server. This is a group into which all its objects are subsequently added. Sharing the roster means, that the organisation's own object can see each other by default. 
 2. Before any objects can be registered, an agent needs to be created in the neighbourhood manager first. Consequently, this creates a separate group in the communication Server, myOrgId_agents. This group does not directly serve any purpose when dealing with visibility, but it enables to check for authorization when an Agent executes some automated tasks.
