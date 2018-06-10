@@ -35,11 +35,10 @@ It is necessary to note, that the Openfire REST API does not allow to create a g
 ```
 mysql> select * from ofGroupProp limit 10;
 +---------------------------------------------------+---------------------------+-----------------------------------------------------------+
-| groupName                                         | name                      | propValue                                                 |
-                       
+| groupName                                         | name                      | propValue                                                 |                      
 +---------------------------------------------------+---------------------------+-----------------------------------------------------------+
 | 0f893317-dd12-4e0f-ae1e-94d1f5977840_ownDevices   | sharedRoster.displayName  | 0f893317-dd12-4e0f-ae1e-94d1f5977840_ownDevices   |
-| 0f893317-dd12-4e0f-ae1e-94d1f5977840_ownDevices   | sharedRoster.groupList    |                                                   |
+| 0f893317-dd12-4e0f-ae1e-94d1f5977840_ownDevices   | sharedRoster.groupList    |                                                           |
 | 0f893317-dd12-4e0f-ae1e-94d1f5977840_ownDevices   | sharedRoster.showInRoster | onlyGroup                                         |
 +---------------------------------------------------+---------------------------+-----------------------------------------------------------+
 10 rows in set (0.00 sec)
