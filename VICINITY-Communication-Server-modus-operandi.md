@@ -37,16 +37,9 @@ mysql> select * from ofGroupProp limit 10;
 +--------------------------------------+---------------------------+--------------------------------------+
 | groupName                            | name                      | propValue                            |
 +--------------------------------------+---------------------------+--------------------------------------+
-| 014e13c9-fe49-4ca5-a7b0-c90c312cf7dc | sharedRoster.displayName  | 014e13c9-fe49-4ca5-a7b0-c90c312cf7dc |
-| 014e13c9-fe49-4ca5-a7b0-c90c312cf7dc | sharedRoster.groupList    |                                      |
-| 014e13c9-fe49-4ca5-a7b0-c90c312cf7dc | sharedRoster.showInRoster | onlyGroup                            |
-| 07938817-d522-45bd-adac-6b156de976cc | sharedRoster.displayName  | 07938817-d522-45bd-adac-6b156de976cc |
-| 07938817-d522-45bd-adac-6b156de976cc | sharedRoster.groupList    |                                      |
-| 07938817-d522-45bd-adac-6b156de976cc | sharedRoster.showInRoster | onlyGroup                            |
-| 0bf8ad95-b635-4640-8fcc-5162a7363fa7 | sharedRoster.displayName  | 0bf8ad95-b635-4640-8fcc-5162a7363fa7 |
-| 0bf8ad95-b635-4640-8fcc-5162a7363fa7 | sharedRoster.groupList    |                                      |
-| 0bf8ad95-b635-4640-8fcc-5162a7363fa7 | sharedRoster.showInRoster | onlyGroup                            |
-| 0d339ed0-e8f5-4933-a030-d2b73302933b | sharedRoster.displayName  | 0d339ed0-e8f5-4933-a030-d2b73302933b |
+| 0f893317-dd12-4e0f-ae1e-94d1f5977840_ownDevices   | sharedRoster.displayName  | 0f893317-dd12-4e0f-ae1e-94d1f5977840_ownDevices   |
+| 0f893317-dd12-4e0f-ae1e-94d1f5977840_ownDevices   | sharedRoster.groupList    |                                                   |
+| 0f893317-dd12-4e0f-ae1e-94d1f5977840_ownDevices   | sharedRoster.showInRoster | onlyGroup                                         |
 +--------------------------------------+---------------------------+--------------------------------------+
 10 rows in set (0.00 sec)
 ```
