@@ -33,7 +33,7 @@ All groups have shared roster. This means that all users within a group can see 
 
 It is necessary to note, that the Openfire REST API does not allow to create a group with shared roster, neither altering existing group to share the roster. This can be done only via the web based administration interface, which is of course highly impractical to be utilized automatically. However, it is possible to alter MySQL tables that are storing this information directly, even from the neighbourhood manager. The table that need to be updated after a group is created is 'ofGroupProp'. There, three new records need to be added. A record with that particular group ID in the 'groupName' column, string 'sharedRoster.displayName' in the 'name' column, and again the group ID in the 'propValue' column. Another record has the same 'groupName', string 'sharedRoster.groupList', and empty string in the 'propValue' column. The last record again has the same 'groupName', string 'sharedRoster.showInRoster' in 'name' column and string 'onlyGroup' in 'propValue'. As an example, proper records for group '3b5e1b65-af6a-48fd-8a31-2c15aa5720b4_ownDevices' look like this:
 ```
-mysql> select * from ofGroupProp limit 10;
+mysql> select * from ofGroupProp limit 3;
 +---------------------------------------------------+---------------------------+-----------------------------------------------------------+
 | groupName                                         | name                      | propValue                                                 |                      
 +---------------------------------------------------+---------------------------+-----------------------------------------------------------+
@@ -41,5 +41,5 @@ mysql> select * from ofGroupProp limit 10;
 | 0f893317-dd12-4e0f-ae1e-94d1f5977840_ownDevices   | sharedRoster.groupList    |                                                           |
 | 0f893317-dd12-4e0f-ae1e-94d1f5977840_ownDevices   | sharedRoster.showInRoster | onlyGroup                                         |
 +---------------------------------------------------+---------------------------+-----------------------------------------------------------+
-10 rows in set (0.00 sec)
+3 rows in set (0.00 sec)
 ```
